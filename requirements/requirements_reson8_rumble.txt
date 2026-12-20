@@ -1,1 +1,1 @@
-vllm[audio]==0.30.0
+vllm[audio]==0.35.0
